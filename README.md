@@ -1,4 +1,4 @@
-# Hi, I'm Craig Mukelani Mvelase 👋
+# Hi, I'm Craig Mukelani Mvelase
 
 Data Analyst | SQL | Power BI | Excel  
 
